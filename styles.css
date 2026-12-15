@@ -7,9 +7,9 @@ body {
 
 #hero {
   background-image: url(img/faded-office.png);
-  background-size:cover;
+  background-size: cover;          /* fills the box, crops the overflow */
+  background-position: center;     /* which part stays visible */
   padding: 40px 40px;
-  height: 350px;
 }
 
 .title {
