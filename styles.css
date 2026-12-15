@@ -7,8 +7,8 @@ body {
 
 #hero {
   background-image: url(img/faded-office.png);
-  background-size: cover;
-  box-sizing: border-box;
+  background-size: cover; /*scales the background to cover the entire element*/
+  box-sizing: border-box; /*ensures width/height includes padding and border*/
   min-height: 100vh;  
   padding: 40px;
 }
